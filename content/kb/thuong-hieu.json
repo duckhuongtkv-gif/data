@@ -1,0 +1,66 @@
+{
+  "_ghiChu": "Ngày 2026-12-04 chủ doanh nghiệp bỏ qua các câu hỏi hồ sơ 2–7. Các mục có \"chuaXacNhan\": true là bản nháp nhưng được dùng để viết bài cho tới khi chủ doanh nghiệp sửa. Không vì thế mà thêm số hay khẳng định ngoài facts.md.",
+  "tenThuongGoi": "DAKOTA VINA",
+  "tenDayDu": "Công ty Cổ phần Thương mại và Dịch vụ DAKOTA VINA",
+  "diaChiWeb": "https://dakota-vina.vercel.app",
+  "diaChiDangKy": "Số 67 Thiện Nhân, Phường Tân Hưng, Thành phố Hải Phòng",
+  "vanPhong": "Số 9 Đào Duy Anh, Phường Tân Hưng, Thành phố Hải Phòng",
+  "email": "dakotavina.jsc@gmail.com",
+  "soZalo": "0935127685",
+  "soZaloHienThi": "0935 127 685",
+
+  "khach": {
+    "chuaXacNhan": true,
+    "la": "Người phụ trách mua hàng, kho, an toàn lao động (EHS) và kỹ thuật của nhà máy trong các khu công nghiệp Hải Dương và vùng lân cận; nhiều nhà máy điện tử có chuyền SMT và phòng sạch.",
+    "lo": [
+      "Hàng đúng tiêu chuẩn nhà máy yêu cầu (RoHS, chống tĩnh điện)",
+      "Giao kịp, không để dừng chuyền",
+      "Giá ổn định, báo giá rõ",
+      "Một đầu mối cho nhiều mã vật tư",
+      "Chứng từ đủ để thanh toán"
+    ]
+  },
+
+  "giong": {
+    "chuaXacNhan": true,
+    "moTa": "Chân thành, thực tế, như người làm nghề nói với người làm nghề. Câu ngắn. Không khoe, không hứa suông.",
+    "xungHo": "Công ty xưng \"DAKOTA VINA\" hoặc \"chúng tôi\"; gọi khách là \"Quý doanh nghiệp\" ở lời mời, \"bạn\" hoặc \"người mua vật tư\" trong thân bài.",
+    "khauHieu": "Cảm nhận sự chân thành"
+  },
+
+  "chuCam": ["số 1", "số một", "hàng đầu", "duy nhất", "tốt nhất", "rẻ nhất", "uy tín nhất", "chất lượng nhất", "cam kết 100%", "đảm bảo 100%", "giá rẻ nhất", "giao ngay lập tức"],
+
+  "nhanDien": {
+    "logo": "anh/logo.jpg (logo thật lấy từ hồ sơ năng lực). Không tự vẽ lại.",
+    "mauChinh": "#074DAD",
+    "mauDam": "#00275E",
+    "mauNhat": "#EAF1FB",
+    "font": "Font hệ thống (system-ui, Segoe UI, Roboto, Arial)",
+    "chuaXacNhan": true
+  },
+
+  "anhThat": [
+    "anh/logo.jpg",
+    "anh/bao-ho-lao-dong.jpg",
+    "anh/vat-tu-phong-sach.jpg",
+    "anh/vat-tu-dong-goi.jpg",
+    "anh/vat-tu-smt.jpg",
+    "anh/nhua-cong-nghiep.jpg",
+    "anh/thiet-bi-nha-may.jpg"
+  ],
+
+  "luatNganh": {
+    "chuaXacNhan": true,
+    "danhSach": [
+      "Luật Quảng cáo: không so sánh tuyệt đối (\"nhất\", \"số 1\", \"hàng đầu\", \"duy nhất\").",
+      "Không bán hàng trực tuyến trên web: không giỏ hàng, nút đặt hàng, biểu mẫu thu thông tin.",
+      "Không nói sản phẩm bảo hộ \"đạt chuẩn\" nếu facts.md không có giấy tờ cho mã hàng đó.",
+      "RoHS găng tay: viết là \"có tuyên bố RoHS 2.0\", không viết \"được chứng nhận\"."
+    ]
+  },
+
+  "trangHocTheo": {
+    "chuaXacNhan": true,
+    "danhSach": []
+  }
+}

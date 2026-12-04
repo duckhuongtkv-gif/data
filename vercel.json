@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "echo khong-can-cai",
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "dist",
+  "trailingSlash": true
+}

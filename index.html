@@ -1,0 +1,263 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DAKOTA VINA – Cung ứng vật tư công nghiệp cho nhà máy</title>
+<meta name="description" content="DAKOTA VINA cung cấp vật tư công nghiệp, hàng tiêu hao và sản phẩm phụ trợ cho nhà máy sản xuất: bảo hộ lao động, vật tư phòng sạch, vật tư đóng gói, vật tư SMT, thiết bị nhà máy.">
+<link rel="icon" href="anh/logo.jpg">
+<meta property="og:title" content="DAKOTA VINA – Cung ứng vật tư công nghiệp cho nhà máy">
+<meta property="og:description" content="Vật tư công nghiệp, hàng tiêu hao và sản phẩm phụ trợ cho nhà máy sản xuất.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="DAKOTA VINA">
+<style>
+:root{--mau:#074DAD;--mau-dam:#00275E;--mau-nhat:#EAF1FB;--chu:#14233d;--phu:#4f5d73;--nen:#f5f8fc;--vien:#dbe4f0;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--chu);background:#fff}
+img{max-width:100%;display:block}
+a{color:var(--mau)}
+.khung{max-width:1080px;margin:0 auto;padding:0 20px}
+.dau{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--vien)}
+.dau .khung{display:flex;align-items:center;gap:16px;min-height:64px}
+.thuong-hieu{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--mau-dam);font-weight:800;font-size:18px;letter-spacing:.02em}
+.thuong-hieu img{width:52px;height:40px;object-fit:contain}
+.menu{display:flex;gap:4px;margin-left:auto}
+.menu a{color:var(--phu);text-decoration:none;font-size:15.5px;padding:8px 12px;border-radius:999px}
+.menu a:hover{background:var(--mau-nhat);color:var(--mau-dam)}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16.5px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.nut svg{width:20px;height:20px;flex:none}
+.nut-chinh{background:var(--mau);color:#fff}
+.nut-chinh:hover{background:var(--mau-dam)}
+.nut-phu{background:#fff;color:var(--mau-dam);border-color:var(--mau)}
+.nut-trang{background:#fff;color:var(--mau-dam)}
+.nut-vien-trang{color:#fff;border-color:rgba(255,255,255,.75)}
+.dau .nut{min-height:42px;padding:0 16px;font-size:15px}
+.mo-dau{background:linear-gradient(180deg,var(--mau-nhat),#fff 85%);padding:56px 0 48px}
+.nhan{display:inline-block;background:#fff;border:1px solid var(--vien);color:var(--mau-dam);font-size:14.5px;font-weight:600;padding:6px 14px;border-radius:999px}
+h1{font-size:44px;line-height:1.18;margin:18px 0 14px;max-width:820px;letter-spacing:-.01em;color:var(--mau-dam)}
+.mo-dau p.phu{font-size:19px;color:var(--phu);max-width:700px;margin:0 0 26px}
+.hang-nut{display:flex;flex-wrap:wrap;gap:12px}
+.so-lieu{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:38px}
+.so-lieu div{background:#fff;border:1px solid var(--vien);border-radius:var(--r);padding:16px 18px}
+.so-lieu b{display:block;font-size:26px;color:var(--mau-dam);line-height:1.2}
+.so-lieu span{font-size:15px;color:var(--phu)}
+section{padding:64px 0;scroll-margin-top:70px}
+section.xam{background:var(--nen)}
+.nhan-muc{display:block;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mau);margin-bottom:8px}
+h2{font-size:32px;line-height:1.25;margin:0 0 24px;letter-spacing:-.01em;max-width:760px;color:var(--mau-dam)}
+.luoi{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.luoi-2{grid-template-columns:repeat(2,1fr)}
+.the{background:#fff;border:1px solid var(--vien);border-radius:var(--r);padding:22px}
+.the img{border-radius:10px;margin-bottom:14px;aspect-ratio:16/9;object-fit:cover;width:100%;background:#fff}
+.the h3{font-size:19px;margin:0 0 6px;line-height:1.35;color:var(--mau-dam)}
+.the p{margin:0;color:var(--phu)}
+.the ul{margin:8px 0 0;padding-left:20px;color:var(--phu)}
+.the li{margin:2px 0}
+.so-thu-tu{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--mau);color:#fff;font-weight:700;align-items:center;justify-content:center;margin-bottom:12px}
+.buoc{font-size:13.5px;font-weight:700;letter-spacing:.06em;color:var(--mau);display:block;margin-bottom:4px}
+.hai-cot{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;align-items:start}
+.chu-dn{display:flex;gap:18px;align-items:flex-start}
+.chan-dung{flex:none;width:92px;height:92px;border-radius:50%;background:var(--mau);color:#fff;font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.chu-dn h3{margin:0;font-size:20px}
+.chuc-danh{color:var(--phu);font-size:15.5px;margin:2px 0 10px}
+blockquote{margin:0;padding:0 0 0 14px;border-left:3px solid var(--mau);font-style:italic}
+.tam-nhin{margin-top:16px}
+details{background:#fff;border:1px solid var(--vien);border-radius:12px;margin:0 0 10px;padding:0 18px}
+summary{cursor:pointer;font-weight:600;padding:16px 28px 16px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:12px;font-size:24px;color:var(--mau)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 16px;color:var(--phu)}
+.keu-goi{background:var(--mau-dam);color:#fff}
+.keu-goi .nhan-muc{color:#9CC2F2}
+.keu-goi h2{color:#fff}
+.keu-goi .dan{color:#fff;opacity:.9;margin:-12px 0 26px;max-width:700px}
+.lien-he{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 28px;margin:30px 0 0;padding:0;list-style:none;color:#fff}
+.lien-he a{color:#fff}
+footer{background:#0d1a2e;color:#b9c4d4;font-size:15px;padding:36px 0 90px}
+footer b{color:#fff}
+footer p{margin:4px 0}
+.zalo-noi{position:fixed;right:16px;bottom:16px;z-index:30;width:62px;height:62px;border-radius:50%;background:var(--mau);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;font-size:12px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.zalo-noi svg{width:24px;height:24px}
+@media (max-width:860px){.luoi,.luoi-2{grid-template-columns:1fr}.hai-cot{grid-template-columns:1fr}}
+@media (max-width:760px){
+  .dau .khung{flex-wrap:wrap;gap:8px 12px;padding-top:8px;padding-bottom:6px}
+  .menu{order:3;width:100%;margin:0 -6px;overflow-x:auto;white-space:nowrap}
+  .dau .nut{margin-left:auto}
+  h1{font-size:31px}h2{font-size:26px}
+  .mo-dau{padding:36px 0}.mo-dau p.phu{font-size:17.5px}
+  .hang-nut .nut{flex:1 1 100%}
+  section{padding:48px 0;scroll-margin-top:110px}
+  .so-lieu{grid-template-columns:repeat(2,1fr)}
+  .lien-he{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="dau">
+  <div class="khung">
+    <a class="thuong-hieu" href="#"><img src="anh/logo.jpg" alt="Logo DAKOTA VINA">DAKOTA VINA</a>
+    <nav class="menu">
+      <a href="#san-pham">Sản phẩm</a>
+      <a href="#quy-trinh">Quy trình</a>
+      <a href="#ve-chung-toi">Về chúng tôi</a>
+      <a href="#hoi-dap">Hỏi đáp</a>
+      <!--menu-kien-thuc-->
+    </nav>
+    <a class="nut nut-chinh" href="#lien-he">Liên hệ</a>
+  </div>
+</header>
+
+<main>
+<section class="mo-dau">
+  <div class="khung">
+    <span class="nhan">Cung ứng công nghiệp · Hiểu nhà máy, hiểu nhu cầu, đáp ứng nhanh</span>
+    <h1>Hàng tiêu hao và sản phẩm phụ trợ cho nhà máy sản xuất</h1>
+    <p class="phu">DAKOTA VINA cung cấp vật tư công nghiệp, hàng tiêu hao và sản phẩm phụ trợ, giúp doanh nghiệp đơn giản hóa việc mua hàng, tối ưu chi phí và duy trì sản xuất ổn định.</p>
+    <div class="hang-nut">
+      <a class="nut nut-chinh" href="#san-pham">Xem sản phẩm</a>
+      <a class="nut nut-phu" href="#lien-he">Nhận tư vấn</a>
+    </div>
+    <div class="so-lieu">
+      <div><b>2018</b><span>năm thành lập</span></div>
+      <div><b>6</b><span>nhóm sản phẩm cung ứng</span></div>
+      <div><b>8:00–17:00</b><span>làm việc từ thứ Hai đến thứ Bảy</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="san-pham">
+  <div class="khung">
+    <span class="nhan-muc">Sản phẩm, dịch vụ</span>
+    <h2>Sáu nhóm vật tư cho hoạt động nhà máy</h2>
+    <div class="luoi">
+      <div class="the"><img src="anh/bao-ho-lao-dong.jpg" alt="Găng tay chống cắt 3M" loading="lazy"><h3>Bảo hộ lao động</h3>
+        <ul><li>Quần áo, đồng phục doanh nghiệp, quần áo mưa</li><li>Găng tay, bao ngón, giày dép, mũ bảo hộ</li><li>Mặt nạ phòng độc, khẩu trang, kính bảo hộ</li><li>Áo phản quang, bịt tai chống ồn, dây đai an toàn</li></ul></div>
+      <div class="the"><img src="anh/vat-tu-phong-sach.jpg" alt="Khăn lau phòng sạch" loading="lazy"><h3>Vật tư phòng sạch</h3>
+        <p>Quần áo phòng sạch, khăn lau, giấy lau, găng tay, vật tư chống tĩnh điện.</p></div>
+      <div class="the"><img src="anh/vat-tu-dong-goi.jpg" alt="Màng chít PE quấn hàng" loading="lazy"><h3>Vật tư đóng gói</h3>
+        <ul><li>Túi nilon, màng PE, thùng carton, băng dính</li><li>Hạt chống ẩm, dây đai</li><li>Pallet gỗ, pallet nhựa</li><li>Mút xốp PE foam, màng xốp hơi</li></ul></div>
+      <div class="the"><img src="anh/vat-tu-smt.jpg" alt="Băng dính nối liệu SMT" loading="lazy"><h3>Vật tư SMT</h3>
+        <p>Băng nối liệu SMT/AI, giấy lau và khăn lau SMT, dụng cụ nối liệu phục vụ sản xuất điện tử.</p></div>
+      <div class="the"><img src="anh/nhua-cong-nghiep.jpg" alt="Thùng nhựa đặc có nắp" loading="lazy"><h3>Vật tư khác</h3>
+        <ul><li>Sản phẩm 3M: băng keo, keo dán</li><li>Thiết bị và phụ kiện bơm keo</li><li>Vật liệu lọc công nghiệp: lõi lọc, túi lọc</li><li>Nhựa công nghiệp, sơn nhà xưởng</li></ul></div>
+      <div class="the"><img src="anh/thiet-bi-nha-may.jpg" alt="Thang nhôm chữ A" loading="lazy"><h3>Thiết bị nhà máy</h3>
+        <ul><li>Thang công nghiệp</li><li>Bảng từ, bảng viết</li><li>Xe nâng hàng</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="linh-vuc" class="xam">
+  <div class="khung">
+    <span class="nhan-muc">Lĩnh vực cung ứng</span>
+    <h2>DAKOTA VINA lo bốn mảng vật tư cho nhà máy</h2>
+    <div class="luoi luoi-2">
+      <div class="the"><h3>Hàng tiêu hao</h3><p>Hàng dùng thường xuyên trong sản xuất và vận hành nhà máy.</p></div>
+      <div class="the"><h3>Sản phẩm phụ trợ</h3><p>Vật tư, dụng cụ hỗ trợ máy móc và dây chuyền.</p></div>
+      <div class="the"><h3>Vật tư bảo trì, sửa chữa</h3><p>Giúp thiết bị hoạt động ổn định.</p></div>
+      <div class="the"><h3>Vật tư theo yêu cầu</h3><p>Tìm và cung cấp dụng cụ, thiết bị phụ trợ, sản phẩm đặc thù theo yêu cầu thực tế của khách hàng.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="vi-sao">
+  <div class="khung">
+    <span class="nhan-muc">Vì sao chọn</span>
+    <h2>Ba lý do khách chọn DAKOTA VINA</h2>
+    <div class="luoi">
+      <div class="the"><span class="so-thu-tu">1</span><h3>Kinh nghiệm thực tế</h3><p>Đội ngũ có kinh nghiệm trong môi trường sản xuất công nghiệp, am hiểu nhu cầu và điều kiện sử dụng vật tư trong nhà máy.</p></div>
+      <div class="the"><span class="so-thu-tu">2</span><h3>Một đầu mối cung ứng</h3><p>Danh mục đa dạng giúp giảm thời gian tìm kiếm vật tư và quản lý nhà cung cấp. Tiếp nhận yêu cầu nhanh, chủ động tìm nguồn phù hợp.</p></div>
+      <div class="the"><span class="so-thu-tu">3</span><h3>Giá minh bạch</h3><p>Chất lượng ổn định, báo giá rõ ràng, cân đối chất lượng, hiệu quả sử dụng và ngân sách doanh nghiệp.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="quy-trinh" class="xam">
+  <div class="khung">
+    <span class="nhan-muc">Quy trình cung ứng</span>
+    <h2>Sáu bước đơn giản, rõ ràng</h2>
+    <div class="luoi">
+      <div class="the"><span class="buoc">BƯỚC 01</span><h3>Tiếp nhận yêu cầu</h3><p>Thông số, mã hàng hoặc ảnh mẫu.</p></div>
+      <div class="the"><span class="buoc">BƯỚC 02</span><h3>Tư vấn sản phẩm</h3><p>Đề xuất lựa chọn phù hợp.</p></div>
+      <div class="the"><span class="buoc">BƯỚC 03</span><h3>Báo giá</h3><p>Giá, quy cách và thời gian dự kiến.</p></div>
+      <div class="the"><span class="buoc">BƯỚC 04</span><h3>Xác nhận đơn hàng</h3><p>Thống nhất điều kiện cung ứng.</p></div>
+      <div class="the"><span class="buoc">BƯỚC 05</span><h3>Giao hàng</h3><p>Giao tại kho của khách hàng, theo nội dung đã thỏa thuận.</p></div>
+      <div class="the"><span class="buoc">BƯỚC 06</span><h3>Hỗ trợ sau bán hàng</h3><p>Tiếp nhận và phối hợp xử lý phản hồi.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ve-chung-toi">
+  <div class="khung">
+    <span class="nhan-muc">Về chúng tôi</span>
+    <h2>Công ty Cổ phần Thương mại và Dịch vụ DAKOTA VINA</h2>
+    <div class="hai-cot">
+      <div class="the chu-dn">
+        <div class="chan-dung" aria-hidden="true">MK</div>
+        <div>
+          <h3>Mạc Đức Khương</h3>
+          <p class="chuc-danh">Giám đốc</p>
+          <blockquote>Niềm tin được xây dựng bằng chất lượng sản phẩm, trách nhiệm và sự tận tâm trong từng công việc. DAKOTA VINA trân trọng mọi cơ hội hợp tác và mong muốn trở thành một mắt xích đáng tin cậy trong chuỗi cung ứng của quý doanh nghiệp.</blockquote>
+        </div>
+      </div>
+      <div>
+        <p style="margin-top:0">DAKOTA VINA được thành lập năm 2018, chuyên cung cấp hàng tiêu hao, vật tư công nghiệp, thiết bị bảo hộ lao động và các sản phẩm hỗ trợ sản xuất, bảo trì, đóng gói và vận hành nhà máy. Chúng tôi hiểu yêu cầu của bộ phận mua hàng, sản xuất, kỹ thuật, bảo trì và quản lý chất lượng: đúng quy cách, chất lượng ổn định, chi phí hợp lý và tiến độ phù hợp.</p>
+        <div class="luoi luoi-2 tam-nhin">
+          <div class="the"><h3>Tầm nhìn</h3><p>Trở thành đối tác cung ứng vật tư công nghiệp đáng tin cậy của các nhà máy và doanh nghiệp tại Việt Nam.</p></div>
+          <div class="the"><h3>Sứ mệnh</h3><p>Mang đến giải pháp cung ứng phù hợp, góp phần tối ưu chi phí, nâng cao hiệu quả và duy trì sự ổn định trong sản xuất.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hoi-dap" class="xam">
+  <div class="khung">
+    <span class="nhan-muc">Câu hỏi thường gặp</span>
+    <h2>Câu hỏi khách hay hỏi</h2>
+    <details><summary>DAKOTA VINA giao hàng ở đâu?</summary><p>Giao hàng tại kho của khách hàng.</p></details>
+    <details><summary>Khu vực nào được phục vụ?</summary><p>Các khu công nghiệp trên địa bàn Hải Dương và vùng lân cận.</p></details>
+    <details><summary>Đổi trả và bảo hành thế nào?</summary><p>Đổi trả và bảo hành thực hiện theo hợp đồng ký với khách hàng.</p></details>
+    <details><summary>Muốn nhận báo giá thì cần gửi gì?</summary><p>Anh chị gửi danh sách vật tư, mã sản phẩm, thông số kỹ thuật hoặc hình ảnh mẫu qua Zalo. DAKOTA VINA báo giá kèm quy cách và thời gian dự kiến.</p></details>
+    <details><summary>Sản phẩm tôi cần không có trong danh mục thì sao?</summary><p>DAKOTA VINA tìm và cung cấp sản phẩm theo yêu cầu thực tế của khách hàng.</p></details>
+    <details><summary>Giờ làm việc của công ty?</summary><p>8:00 đến 17:00, thứ Hai đến thứ Bảy.</p></details>
+  </div>
+</section>
+
+<section id="lien-he" class="keu-goi">
+  <div class="khung">
+    <span class="nhan-muc">Liên hệ</span>
+    <h2>Quý doanh nghiệp cần tìm vật tư cho nhà máy?</h2>
+    <p class="dan">Gửi danh sách vật tư, mã sản phẩm, thông số kỹ thuật hoặc hình ảnh mẫu qua Zalo, hoặc gọi trong giờ làm việc 8:00 đến 17:00, thứ Hai đến thứ Bảy.</p>
+    <div class="hang-nut">
+      <a class="nut nut-trang" href="https://zalo.me/0935127685" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg>Nhắn Zalo 0935 127 685</a>
+      <a class="nut nut-vien-trang" href="tel:0935127685">Gọi điện</a>
+    </div>
+    <ul class="lien-he">
+      <li><b>Văn phòng giao dịch:</b> Số 9 Đào Duy Anh, Phường Tân Hưng, TP Hải Phòng</li>
+      <li><b>Địa chỉ đăng ký:</b> Số 67 Thiện Nhân, Phường Tân Hưng, Thành phố Hải Phòng</li>
+      <li><b>Giờ làm việc:</b> 8:00 đến 17:00, thứ Hai đến thứ Bảy</li>
+      <li><b>Email:</b> <a href="mailto:dakotavina.jsc@gmail.com">dakotavina.jsc@gmail.com</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="khung">
+    <p><b>Công ty Cổ phần Thương mại và Dịch vụ DAKOTA VINA</b></p>
+    <p>Địa chỉ đăng ký: Số 67 Thiện Nhân, Phường Tân Hưng, Thành phố Hải Phòng</p>
+    <p>Văn phòng giao dịch: Số 9 Đào Duy Anh, Phường Tân Hưng, TP Hải Phòng</p>
+    <p>Điện thoại, Zalo: 0935 127 685 · Email: dakotavina.jsc@gmail.com</p>
+    <p>Mã số doanh nghiệp: 0801 262 166 · Thành lập năm 2018</p>
+    <p>Bản quyền thuộc về Công ty Cổ phần Thương mại và Dịch vụ DAKOTA VINA © 2026.</p>
+  </div>
+</footer>
+
+<a class="zalo-noi" href="https://zalo.me/0935127685" target="_blank" rel="noopener" aria-label="Nhắn Zalo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg>Zalo</a>
+
+</body>
+</html>

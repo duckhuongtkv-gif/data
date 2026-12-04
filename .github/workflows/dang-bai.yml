@@ -1,0 +1,20 @@
+name: dang-bai
+# Dựng lại website đúng giờ đăng: 08:00 và 19:00 giờ VN (01:00 và 12:00 UTC).
+# Cần secret VERCEL_DEPLOY_HOOK (Vercel > Project > Settings > Git > Deploy Hooks, nhánh main).
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+
+jobs:
+  dang-bai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Gọi Deploy Hook của Vercel
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "Chưa có secret VERCEL_DEPLOY_HOOK"; exit 1; fi
+          curl -fsS -X POST "$HOOK"
