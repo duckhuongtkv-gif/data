@@ -3,12 +3,12 @@
 Lấy từ trên xuống. Viết xong đánh dấu `[XONG <slug>]`, bỏ thì `[BỎ] lý do`.
 Mỗi đề ghi nhóm sản phẩm để chọn ảnh thật và link nội bộ.
 
-1. Cách chọn găng tay bảo hộ cho từng công đoạn trong nhà máy điện tử — Bảo hộ lao động
-2. Găng tay phủ PU sợi carbon: dùng khi nào, khác găng nitrile ra sao — Bảo hộ lao động
-3. RoHS 2.0 là gì và người mua vật tư cần hỏi nhà cung cấp giấy tờ gì — Bảo hộ lao động
-4. Bao ngón tay: chọn cỡ, chất liệu và lúc nào nên thay — Bảo hộ lao động
-5. Vật tư tiêu hao trong phòng sạch: danh sách kiểm tra cho người mới phụ trách — Vật tư phòng sạch
-6. Khăn lau phòng sạch: phân biệt các loại và cách chọn theo cấp độ phòng — Vật tư phòng sạch
+1. Cách chọn găng tay bảo hộ cho từng công đoạn trong nhà máy điện tử — Bảo hộ lao động — [BỎ] lô 2026-12-08: giám khảo 8,4 / 8,6 sau 3 vòng sửa (cần ≥ 9); chê: thiếu tiêu chuẩn đo có link nguồn, mục phòng sạch chung chung
+2. Găng tay phủ PU sợi carbon: dùng khi nào, khác găng nitrile ra sao — Bảo hộ lao động — [BỎ] lô 2026-12-08: giám khảo 8,6 / 8,0 sau 3 vòng sửa; chê: thiếu tiêu chuẩn chống tĩnh điện có link, nhiều chữ 'thường'
+3. RoHS 2.0 là gì và người mua vật tư cần hỏi nhà cung cấp giấy tờ gì — Bảo hộ lao động — [BỎ] lô 2026-12-08: giám khảo 7,6 / 7,4 sau 3 vòng sửa; chê: tiêu đề hứa 'RoHS 2.0 là gì' nhưng không có nguồn chính thống để định nghĩa (không mở được trang EU từ phiên chạy)
+4. Bao ngón tay: chọn cỡ, chất liệu và lúc nào nên thay — Bảo hộ lao động — [BỎ] lô 2026-12-08: giám khảo 8,2 / 8,2 sau 3 vòng sửa; chê: bảng chất liệu chung chung, mốc thay chưa cụ thể
+5. Vật tư tiêu hao trong phòng sạch: danh sách kiểm tra cho người mới phụ trách — Vật tư phòng sạch — [BỎ] lô 2026-12-08: giám khảo 8,2 / 8,4 sau 3 vòng sửa; chê: thiếu chiều sâu đặc thù phòng sạch, không nêu tên chuẩn có link
+6. Khăn lau phòng sạch: phân biệt các loại và cách chọn theo cấp độ phòng — Vật tư phòng sạch — [BỎ] lô 2026-12-08: giám khảo 8,6 / 8,4 sau 3 vòng sửa; chê: không nêu chuẩn phân cấp phòng sạch và chuẩn thử khăn có link
 7. Túi chống tĩnh điện: các loại thường gặp và cách bảo quản linh kiện — Vật tư đóng gói
 8. Màng PE, xốp hơi, thùng carton: chọn vật tư đóng gói hàng điện tử xuất xưởng — Vật tư đóng gói
 9. Vật tư SMT tiêu hao: những thứ nên luôn có sẵn trong kho chuyền — Vật tư SMT
