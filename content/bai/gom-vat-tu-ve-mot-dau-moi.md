@@ -11,7 +11,7 @@ anhNguon: Ảnh sản phẩm DAKOTA VINA
 
 Nhà máy dùng rất nhiều loại vật tư nhỏ. Găng tay, khẩu trang, băng keo, vật tư đóng gói, vật tư phòng sạch. Mỗi loại một nhà cung cấp thì người mua phải gọi nhiều nơi, đối chiếu nhiều báo giá, nhận nhiều chứng từ.
 
-Gom về một đầu mối là cách nhiều nhà máy chọn để bớt việc. Nhưng gom không phải lúc nào cũng tốt. Bài này giúp bạn tự cân nhắc và biết cần thỏa thuận gì trước khi gom.
+Gom về một đầu mối là một cách để bớt việc. Nhưng gom không phải lúc nào cũng tốt. Bài này giúp bạn tự cân nhắc và biết cần thỏa thuận gì trước khi gom.
 
 ## Gom về một đầu mối nghĩa là gì
 
@@ -23,7 +23,7 @@ Gom không có nghĩa là mua hết ở một nơi, mãi mãi. Bạn vẫn có t
 
 **Bớt đầu việc cho người mua.** Một lần gửi yêu cầu, một lần nhận báo giá. Người phụ trách có thêm thời gian cho việc khác.
 
-**Chứng từ gọn.** Một bộ hồ sơ nhà cung cấp, một cách xuất chứng từ. Phòng kế toán đối chiếu nhanh hơn.
+**Chứng từ gọn.** Một bộ hồ sơ nhà cung cấp, một cách xuất chứng từ. Phòng kế toán có thể đối chiếu gọn hơn.
 
 **Dễ theo dõi.** Khi hàng đến, bạn biết hỏi ai. Không phải đoán lỗi nằm ở nhà cung cấp nào.
 
