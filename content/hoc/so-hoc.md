@@ -21,3 +21,12 @@ Mẫu:
 - Nguyên nhân gốc: (a) phiên chạy không mở được trang chính thống (ec.europa.eu, eur-lex.europa.eu bị proxy chặn), nên không dẫn được tiêu chuẩn có nguồn; (b) `trangHocTheo` trong thuong-hieu.json rỗng nên giám khảo không có trang mẫu để so, và chấm 9 rất khó; (c) facts.md chỉ có 1 dữ kiện sản phẩm (tuyên bố RoHS cho găng PU sợi carbon) nên bài thiếu chất liệu riêng của DAKOTA VINA.
 - Bài học / lần sau làm khác: chủ doanh nghiệp cần (1) cho phép host nguồn chuẩn (eur-lex.europa.eu, environment.ec.europa.eu, iest.org, iso.org) trong môi trường Routine, (2) chọn 2–3 trang mẫu điền vào `trangHocTheo`, (3) bổ sung dữ kiện sản phẩm thật vào facts.md. Trong lúc chờ, viết đề ít phụ thuộc tiêu chuẩn hơn (ví dụ mục 14, 15 về cách làm việc) và gọi đủ 4 cửa theo thứ tự để không tốn vòng.
 - Không hạ chuẩn để lấp khung: 6 khung vẫn trống.
+
+## Lô 2026-12-09
+- Khung thiếu trước lô: cả 6 khung từ 2026-12-09 08:00 đến 2026-12-11 19:00.
+- Bài viết: không có bài nào được đăng. Chỉ làm đề mục 14 (chỉ dựa facts.md, không cần tiêu chuẩn ngoài); bị bỏ sau 3 vòng sửa.
+- Điểm giám khảo: vòng 1 = 8,2 / 7,6; vòng 2 = 8,2 / 8,4; vòng 3 = 8,8 / 8,8 (cần ≥ 9). Cửa kiểm chứng nguồn: ĐẠT. Chưa chạy doc-gia-thu và kiem-duyet-thuong-hieu vì chưa qua cửa giám khảo.
+- Giám khảo chê lặp lại: nhận định chung không có nguồn (lợi/rủi ro của việc gom), thiếu bảng mẫu điền sẵn, đoạn giới thiệu công ty giống danh mục. Điểm tăng đều qua các vòng (7,9 → 8,3 → 8,8), cho thấy chỉ thiếu thêm một vòng.
+- Nguyên nhân gốc vẫn như lô 2026-12-08: trangHocTheo rỗng nên giám khảo không có bài mẫu để so; facts.md quá mỏng; mạng vẫn chặn eur-lex, iso, iec.
+- Lần sau làm khác: viết sẵn bảng mẫu điền ngay từ vòng 1, mở bài ghi rõ đây là kinh nghiệm chung, không viết nhận định về nhóm hàng cụ thể. Chủ doanh nghiệp nên cân nhắc cho tối đa 4 vòng sửa hoặc hạ ngưỡng xuống 8,5 cho đề cách làm việc; hiện giữ nguyên ngưỡng 9.
+- Dừng sau đề 14: các đề còn lại (7–13, 15) phụ thuộc tiêu chuẩn ngoài hoặc cùng nguyên nhân gốc, nên không chạy tiếp trong lượt này. 6 khung vẫn trống.

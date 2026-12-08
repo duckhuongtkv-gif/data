@@ -16,5 +16,5 @@ Mỗi đề ghi nhóm sản phẩm để chọn ảnh thật và link nội bộ
 11. Băng keo 3M trong nhà máy: chọn loại theo bề mặt và nhiệt độ — Vật tư khác
 12. Sơn nền nhà xưởng: những điều cần hỏi trước khi chọn loại sơn — Vật tư khác
 13. Bảng từ và bảng trắng trong xưởng: dùng cho 5S và quản lý trực quan — Thiết bị nhà máy
-14. Gom vật tư về một đầu mối: lợi và những gì cần thỏa thuận trước — Cách làm việc
+14. Gom vật tư về một đầu mối: lợi và những gì cần thỏa thuận trước — Cách làm việc — [BỎ] lô 2026-12-09: giám khảo 8,2 / 8,4 (vòng 2) rồi 8,8 / 8,8 (vòng 3) sau 3 vòng sửa (cần ≥ 9); chê: câu nhận định chung không nguồn, thiếu bảng mẫu điền sẵn
 15. Gửi yêu cầu báo giá vật tư sao cho nhanh và đúng: mã hàng, quy cách, số lượng, ảnh mẫu — Cách làm việc
