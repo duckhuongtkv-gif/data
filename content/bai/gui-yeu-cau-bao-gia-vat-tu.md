@@ -1,6 +1,6 @@
 ---
-title: Gửi yêu cầu báo giá vật tư: 8 mục để nhà cung cấp hiểu đúng ngay lần đầu
-description: Bảng 8 mục kèm tin nhắn mẫu điền sẵn và danh sách kiểm tra báo giá giúp người mua vật tư nhà máy gửi yêu cầu rõ ràng, đỡ phải hỏi đi hỏi lại.
+title: Gửi yêu cầu báo giá vật tư: điền đủ 8 mục để yêu cầu rõ ràng
+description: Bảng 8 mục kèm tin nhắn mẫu và danh sách kiểm tra báo giá giúp người mua vật tư nhà máy gửi yêu cầu rõ ràng, đỡ phải hỏi đi hỏi lại.
 slug: gui-yeu-cau-bao-gia-vat-tu
 publishAt: 2026-12-11T08:00:00+07:00
 chuyenMuc: Cách làm việc
@@ -13,32 +13,32 @@ Bạn gửi một dòng "báo giá giúp găng tay". Nhà cung cấp phải hỏ
 
 ## Mẫu yêu cầu báo giá: điền 8 mục
 
-Sao chép bảng này vào tin nhắn hoặc email. Mỗi vật tư một dòng. Các ví dụ trong cột bên phải là số minh họa, bạn thay bằng số thật.
+Sao chép bảng này vào tin nhắn hoặc email. Mỗi vật tư một dòng. Phần trong ngoặc là chỗ bạn thay bằng thông tin thật.
 
 | Mục | Điền gì | Ví dụ minh họa |
 |---|---|---|
 | 1. Tên vật tư | Tên bạn đang dùng trong kho | Găng tay phủ PU |
 | 2. Mã hàng nội bộ | Mã trong hệ thống nhà máy. Chưa có thì ghi "chưa có" | GT-PU-01 |
 | 3. Quy cách | Kích thước, cỡ, chất liệu, màu | Cỡ M, màu xám |
-| 4. Số lượng và đơn vị | Số lượng mỗi lần, đơn vị tính | 500 đôi |
-| 5. Nhu cầu mua | Mua một lần hay mua đều, ngày cần hàng | Mua đều hằng tháng, cần trước 20/12 |
+| 4. Số lượng và đơn vị | Số lượng mỗi lần, đơn vị tính | (số) đôi |
+| 5. Nhu cầu mua | Mua một lần hay mua đều, ngày cần hàng | Mua đều hằng tháng, cần trước (ngày/tháng) |
 | 6. Nơi giao và chứng từ | Kho nhận hàng, hóa đơn hay phiếu giao hàng | Kho nhà máy, cần hóa đơn |
 | 7. Tiêu chuẩn, giấy tờ | Tiêu chuẩn nhà máy yêu cầu, giấy tờ đi kèm | Cần tuyên bố RoHS 2.0 |
-| 8. Ảnh mẫu | Ảnh hàng đang dùng và ảnh tem nhãn | 3 ảnh: mặt trước, mặt sau, tem |
+| 8. Ảnh mẫu | Ảnh hàng đang dùng và ảnh tem nhãn | Ảnh mặt trước, mặt sau, tem |
 
 Điền đủ 8 mục, người nhận báo giá dễ hiểu hơn. Thiếu mục nào, họ phải hỏi lại mục đó.
 
 ## Tin nhắn mẫu điền đủ
 
-Đây là tin nhắn Zalo mẫu. Tên mã và số liệu chỉ để minh họa.
+Đây là tin nhắn Zalo mẫu. Mã hàng chỉ để minh họa, phần trong ngoặc bạn tự điền.
 
 > Gửi DAKOTA VINA, nhà máy chúng tôi cần báo giá 2 vật tư.
 >
-> **Vật tư 1.** Găng tay phủ PU. Mã nội bộ GT-PU-01. Cỡ M, màu xám. Số lượng 500 đôi. Mua đều hằng tháng, cần trước 20/12. Giao tại kho nhà máy, cần hóa đơn. Cần tuyên bố RoHS 2.0. Kèm 3 ảnh.
+> **Vật tư 1.** Găng tay phủ PU. Mã nội bộ GT-PU-01. Cỡ M, màu xám. Số lượng (số) đôi. Mua đều hằng tháng, cần trước (ngày/tháng). Giao tại kho nhà máy, cần hóa đơn. Cần tuyên bố RoHS 2.0. Kèm ảnh.
 >
-> **Vật tư 2.** Khăn lau phòng sạch. Mã nội bộ chưa có. Kích thước 23 x 23 cm. Số lượng 20 túi. Mua một lần, cần trước 15/12. Giao tại kho nhà máy, cần phiếu giao hàng. Yêu cầu: dùng trong khu vực chống tĩnh điện. Kèm 2 ảnh, trong đó có ảnh tem túi.
+> **Vật tư 2.** Khăn lau phòng sạch. Mã nội bộ chưa có. Kích thước (dài x rộng) cm. Số lượng (số) túi. Mua một lần, cần trước (ngày/tháng). Giao tại kho nhà máy, cần phiếu giao hàng. Yêu cầu: dùng trong khu vực chống tĩnh điện. Kèm ảnh, trong đó có ảnh tem túi.
 
-Hai vật tư thuộc hai nhóm khác nhau, vẫn viết cùng một khung. Người nhận đọc từ trên xuống là đối chiếu được từng món.
+Hai vật tư khác loại vẫn viết cùng một khung. Người nhận đọc từ trên xuống là đối chiếu được từng món.
 
 ## Vì sao từng mục cần có
 
@@ -56,7 +56,7 @@ Găng tay có cỡ. Băng keo có bề rộng và độ dài cuộn. Khăn lau c
 
 ### Nhu cầu mua
 
-Nhà cung cấp cần biết bạn mua một lần hay mua đều để tính báo giá cho đúng. Ghi thêm ngày bạn cần hàng bằng ngày cụ thể, ví dụ 20/12. Thời gian giao hai bên sẽ thống nhất khi xác nhận đơn hàng.
+Nói rõ bạn mua một lần hay mua đều để người nhận hiểu nhu cầu của bạn. Ghi thêm ngày bạn cần hàng bằng ngày cụ thể, đừng chờ nhà cung cấp tự đoán.
 
 ### Nơi giao và chứng từ
 
@@ -80,7 +80,7 @@ Khi báo giá về, đối chiếu với yêu cầu bạn đã gửi:
 2. Có ghi chứng từ đi kèm và nơi giao.
 3. Báo giá có hiệu lực đến ngày nào.
 4. Điều kiện thanh toán.
-5. Thời gian giao đã được hai bên ghi rõ, không để trống.
+5. Có ghi ngày giao, không để trống.
 6. Số lượng đặt tối thiểu, nếu có.
 7. Món nào khác mẫu của bạn thì có ghi chú lý do.
 
