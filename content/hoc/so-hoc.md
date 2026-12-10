@@ -34,7 +34,7 @@ Mẫu:
 ## Lô 2026-12-11
 - Khung thiếu trước lô: cả 6 khung từ 2026-12-11 08:00 đến 2026-12-13 19:00.
 - Bài viết: không có bài nào được đăng. Chỉ làm đề 15 (khung 11/12 08:00), chỉ dựa facts.md; bị bỏ sau 3 vòng sửa.
-- Điểm 2 giám khảo: vòng 1 = 7,6 / 7,6; vòng 2 = 8,4 / 8,2; vòng 3 = 8,2 / chưa nhận (giám khảo thứ hai chưa trả khi chốt; điểm thứ nhất 8,2 đã khiến trung bình không thể đạt 9). Cần ≥ 9. Cửa kiểm chứng nguồn: vòng 3 ĐẠT. Chưa chạy doc-gia-thu và kiem-duyet-thuong-hieu vì chưa qua giám khảo.
+- Điểm 2 giám khảo: vòng 1 = 7,6 / 7,6; vòng 2 = 8,4 / 8,2; vòng 3 = 8,2 / 8,8 (trung bình 8,5). Cần ≥ 9. Cửa kiểm chứng nguồn: vòng 3 ĐẠT. Chưa chạy doc-gia-thu và kiem-duyet-thuong-hieu vì chưa qua giám khảo.
 - Giám khảo chê lặp lại: (1) không có trang mẫu (trangHocTheo rỗng) nên không có chuẩn để so; (2) khẳng định chung về ngành và cách làm của công ty không có trong facts.md; (3) ví dụ điền còn chỗ trống; (4) ảnh thiet-bi-nha-may.jpg lệch chủ đề; (5) FAQ trùng ý bảng.
 - Điểm tăng 7,6 → 8,3 rồi chững ở 8,2: sửa theo từng góp ý làm bài dài hơn nhưng không sắc hơn; cửa nguồn cấm số ví dụ nên bài mẫu phải để chỗ trống, giám khảo lại chê chỗ trống.
 - Lần sau làm khác: (a) chủ doanh nghiệp điền trangHocTheo và bổ sung dữ kiện sản phẩm vào facts.md; (b) cho phép host nguồn chuẩn trong môi trường Routine (eur-lex, iso, iec, iest vẫn bị proxy chặn); (c) cân nhắc cho phép số minh họa gắn nhãn "ví dụ" trong soat-giong; (d) ngưỡng 9 chưa đạt được ở cả 3 lô liên tiếp (7 đề đã bỏ), cần chủ doanh nghiệp xem lại.
