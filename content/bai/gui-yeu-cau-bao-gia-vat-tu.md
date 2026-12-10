@@ -9,7 +9,7 @@ anhAlt: Thiết bị và vật tư trong nhà xưởng
 anhNguon: Ảnh DAKOTA VINA
 ---
 
-Bạn gửi một dòng "báo giá giúp găng tay". Nhà cung cấp phải hỏi lại năm câu. Hai bên mất một buổi chỉ để biết bạn cần gì. Bài này đưa ra một mẫu để điền sẵn. Đây là kinh nghiệm làm việc chung, không phải quy định bắt buộc.
+Bạn gửi một dòng "báo giá giúp găng tay". Nhà cung cấp phải hỏi lại nhiều câu. Hai bên mất thời gian chỉ để biết bạn cần gì. Bài này đưa ra một mẫu để điền sẵn. Đây là kinh nghiệm làm việc chung, không phải quy định bắt buộc.
 
 ## Mẫu yêu cầu báo giá: điền 6 mục
 
@@ -24,7 +24,7 @@ Sao chép bảng này vào tin nhắn hoặc email. Mỗi vật tư một dòng.
 | 5. Yêu cầu riêng | Tiêu chuẩn nhà máy yêu cầu, giấy tờ cần kèm | Cần tuyên bố RoHS 2.0 |
 | 6. Ảnh mẫu | Ảnh hàng đang dùng, ảnh tem nhãn | Chụp mặt trước, mặt sau, tem |
 
-Điền đủ 6 mục, người nhận báo giá hiểu ngay. Thiếu mục nào, họ phải hỏi lại mục đó.
+Điền đủ 6 mục, người nhận báo giá dễ hiểu hơn. Thiếu mục nào, họ phải hỏi lại mục đó.
 
 ## Vì sao từng mục cần có
 
@@ -44,7 +44,7 @@ Ghi rõ đơn vị. "10 hộp" và "10 cái" khác nhau rất xa. Ghi thêm bạ
 
 Đây là mục nhà máy điện tử cần chú ý kỹ. Nếu khách của bạn yêu cầu một tiêu chuẩn, hãy nêu ngay từ đầu. Nếu cần giấy tờ đi kèm, nói luôn là cần giấy gì. Đừng để đến lúc nhận hàng mới hỏi.
 
-Về phía DAKOTA VINA, hiện có bản tuyên bố RoHS 2.0 do DAKOTA VINA đứng tên cho găng tay phủ PU sợi carbon. Với các mã khác, chúng tôi sẽ trao đổi với bạn về giấy tờ khi nhận yêu cầu.
+Về phía DAKOTA VINA, hiện có bản tuyên bố RoHS 2.0 do DAKOTA VINA đứng tên cho găng tay phủ PU sợi carbon. Với các mã khác, mời bạn nêu yêu cầu giấy tờ ở mục 5 khi gửi danh sách.
 
 ### Ảnh mẫu
 
