@@ -13,6 +13,14 @@ Kho này là website giới thiệu của Công ty Cổ phần Thương mại v�
 - `.github/workflows/`: `content-check` (soát mỗi PR), `dang-bai` (dựng lại lúc 08:00 và 19:00 giờ VN).
 - `.claude/skills/viet-bai/`, `.claude/agents/`: quy trình viết bài và các giám khảo.
 - `ops/routines/web.md`: prompt dán sẵn cho Routine "web".
+- `.claude/skills/dang-bai-facebook/`: soạn, soát và điền bài lên Trang Facebook bằng Claude in Chrome. `content/facebook/`: bài nháp, bài đã xếp lịch, nhật ký, bài mẫu. `ops/routines/facebook.md`: câu lệnh cho tác vụ Facebook hằng tuần (chạy trên máy, cần Chrome).
+
+## Luật bài Facebook
+
+- Làm theo skill `dang-bai-facebook`. Nguồn: bài Kiến thức đã đăng, `content/kb/facts.md`, hoặc lời chủ doanh nghiệp. Cùng luật số liệu, chữ cấm, ảnh như bài Kiến thức.
+- Trợ lý soạn và điền sẵn, chủ doanh nghiệp duyệt rồi mới đăng. Chạy tự động thì chỉ lưu nháp ("Hoàn tất sau"), không bấm "Đăng" hay "Lên lịch".
+- Không nhập mật khẩu, mã xác minh; không nhắn tin, không trả lời bình luận thay chủ doanh nghiệp.
+- PR nhánh `content/fb-*` không tự merge.
 
 ## Khi được nhờ sửa website
 

@@ -28,6 +28,15 @@
     "khauHieu": "Cảm nhận sự chân thành"
   },
 
+  "facebook": {
+    "chuaXacNhan": true,
+    "tenTrang": "",
+    "xungHo": "Công ty xưng \"DAKOTA VINA\" hoặc \"bên em\"; gọi khách là \"anh chị\" từ đầu đến cuối bài.",
+    "lichDang": "Thứ Ba, thứ Năm, thứ Bảy lúc 08:00 giờ VN; mỗi ngày tối đa 1 bài.",
+    "loiMoi": "Nhắn Zalo hoặc gọi 0935 127 685, gửi danh sách vật tư, mã hàng hoặc ảnh mẫu.",
+    "mauGiong": []
+  },
+
   "chuCam": ["số 1", "số một", "hàng đầu", "duy nhất", "tốt nhất", "rẻ nhất", "uy tín nhất", "chất lượng nhất", "cam kết 100%", "đảm bảo 100%", "giá rẻ nhất", "giao ngay lập tức"],
 
   "nhanDien": {

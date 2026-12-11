@@ -1,0 +1,14 @@
+Tiệm nghỉ Tết mà Google Maps vẫn ghi "Đang mở cửa", khách tới nơi mới biết.
+
+Nghỉ liền từ 6 ngày trở xuống thì anh chị đặt Giờ đặc biệt trong hồ sơ tiệm trên Google:
+
+1. Mở Google Maps, nhấn Doanh nghiệp, rồi Chỉnh sửa trang doanh nghiệp.
+2. Vào Giờ hoạt động, bấm hình bút chì cạnh Giờ đặc biệt.
+3. Thêm ngày nghỉ, đánh dấu ô "Đã đóng cửa", bấm Lưu.
+
+Giờ Tết chỉ hiện khi giờ hằng tuần của tiệm đang đặt ở kiểu "Mở cửa và có giờ hoạt động chính", nên anh chị kiểm chỗ này trước.
+
+Nghỉ từ 8 ngày trở lên thì Google chỉ dùng "Tạm thời đóng cửa". Cách này có thể làm tiệm bị xếp sau những tiệm đang mở khi khách tìm bằng cụm từ chung chung.
+
+Xem bài đầy đủ, có bảng mẫu điền Giờ đặc biệt cho một quán ăn nghỉ từ 29 tháng Chạp đến mùng 4:
+https://www.giftytech.com/kien-thuc/dat-gio-dac-biet-google-maps-nghi-tet
