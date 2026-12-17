@@ -15,6 +15,6 @@ Mỗi đề ghi nhóm sản phẩm để chọn ảnh thật và link nội bộ
 10. Khăn lau stencil và giấy lau máy in kem hàn: dùng sao cho đúng — Vật tư SMT
 11. Băng keo 3M trong nhà máy: chọn loại theo bề mặt và nhiệt độ — Vật tư khác
 12. Sơn nền nhà xưởng: những điều cần hỏi trước khi chọn loại sơn — Vật tư khác
-13. Bảng từ và bảng trắng trong xưởng: dùng cho 5S và quản lý trực quan — Thiết bị nhà máy
+13. Bảng từ và bảng trắng trong xưởng: dùng cho 5S và quản lý trực quan — Thiết bị nhà máy — [BỎ] lô 2026-12-18: giám khảo 8,3 (vòng 1), 8,4 / 8,4 (vòng 2), 8,2 / 8,4 (vòng 3, trung bình 8,3) sau 3 vòng sửa; chê: thiếu cỡ tham khảo cụ thể (không có nguồn nên không nêu số), gán 5S gượng, đoạn lặp, ảnh chung không thấy bảng
 14. Gom vật tư về một đầu mối: lợi và những gì cần thỏa thuận trước — Cách làm việc — [BỎ] lô 2026-12-09: giám khảo 8,2 / 8,4 (vòng 2) rồi 8,8 / 8,8 (vòng 3) sau 3 vòng sửa (cần ≥ 9); chê: câu nhận định chung không nguồn, thiếu bảng mẫu điền sẵn
 15. Gửi yêu cầu báo giá vật tư sao cho nhanh và đúng: mã hàng, quy cách, số lượng, ảnh mẫu — Cách làm việc — [BỎ] lô 2026-12-11: giám khảo 7,6 / 7,6 (vòng 1), 8,4 / 8,2 (vòng 2), 8,2 / 8,8 (vòng 3, trung bình 8,5) sau 3 vòng sửa; chê: không có trang mẫu để so, ví dụ điền còn chỗ trống, ảnh minh họa lệch chủ đề, vài khẳng định chung không có nguồn
