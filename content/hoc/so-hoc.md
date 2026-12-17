@@ -39,3 +39,12 @@ Mẫu:
 - Điểm tăng 7,6 → 8,3 rồi chững ở 8,2: sửa theo từng góp ý làm bài dài hơn nhưng không sắc hơn; cửa nguồn cấm số ví dụ nên bài mẫu phải để chỗ trống, giám khảo lại chê chỗ trống.
 - Lần sau làm khác: (a) chủ doanh nghiệp điền trangHocTheo và bổ sung dữ kiện sản phẩm vào facts.md; (b) cho phép host nguồn chuẩn trong môi trường Routine (eur-lex, iso, iec, iest vẫn bị proxy chặn); (c) cân nhắc cho phép số minh họa gắn nhãn "ví dụ" trong soat-giong; (d) ngưỡng 9 chưa đạt được ở cả 3 lô liên tiếp (7 đề đã bỏ), cần chủ doanh nghiệp xem lại.
 - Không hạ chuẩn để lấp khung: 6 khung vẫn trống.
+
+## Lô 2026-12-18
+- Khung thiếu trước lô: cả 6 khung từ 2026-12-18 08:00 đến 2026-12-20 19:00.
+- Bài viết: không có bài nào được đăng. Chỉ làm đề 13 (bảng từ, bảng trắng, 5S; khung 18/12 08:00), chọn vì ít phụ thuộc tiêu chuẩn ngoài; bị bỏ sau 3 vòng sửa.
+- Điểm 2 giám khảo: vòng 1 = 8,2 / 8,4; vòng 2 = 8,4 / 8,4; vòng 3 = 8,2 / 8,4 (cần ≥ 9). Cửa kiểm chứng nguồn: ĐẠT ở vòng 2 và 3. Chưa chạy doc-gia-thu và kiem-duyet-thuong-hieu vì chưa qua giám khảo.
+- Giám khảo chê lặp lại: thiếu cỡ/thông số tham khảo cụ thể (cửa nguồn cấm số không có link nên bài né số, giám khảo lại chê thiếu thứ để so báo giá); gán 5S vào từng khu gượng, không có nguồn; đoạn ví dụ lặp; ảnh chung không thấy bảng; trangHocTheo rỗng nên không có trang mẫu để so.
+- Điểm đứng yên ở 8,2–8,4 qua 3 vòng: sửa theo góp ý làm bài dài thêm (1.000 → 1.370 từ) nhưng không lên điểm. Cùng kiểu với lô 2026-12-08, 09, 11.
+- Lần sau làm khác: không đổi được bằng cách viết lại. Cần chủ doanh nghiệp (a) điền trangHocTheo, (b) bổ sung dữ kiện sản phẩm vào facts.md (kích thước, chất liệu bảng từ thật), (c) cho phép host nguồn chuẩn trong Routine, (d) xem lại ngưỡng 9 hoặc cho số "ví dụ" gắn nhãn, (e) có ảnh thật của bảng từ. Các đề 7–12 cùng nguyên nhân gốc nên chưa chạy trong lượt này.
+- Không hạ chuẩn để lấp khung: 6 khung vẫn trống.
