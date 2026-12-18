@@ -48,3 +48,10 @@ Mẫu:
 - Điểm đứng yên ở 8,2–8,4 qua 3 vòng: sửa theo góp ý làm bài dài thêm (1.000 → 1.370 từ) nhưng không lên điểm. Cùng kiểu với lô 2026-12-08, 09, 11.
 - Lần sau làm khác: không đổi được bằng cách viết lại. Cần chủ doanh nghiệp (a) điền trangHocTheo, (b) bổ sung dữ kiện sản phẩm vào facts.md (kích thước, chất liệu bảng từ thật), (c) cho phép host nguồn chuẩn trong Routine, (d) xem lại ngưỡng 9 hoặc cho số "ví dụ" gắn nhãn, (e) có ảnh thật của bảng từ. Các đề 7–12 cùng nguyên nhân gốc nên chưa chạy trong lượt này.
 - Không hạ chuẩn để lấp khung: 6 khung vẫn trống.
+
+## Lô 2026-12-19
+- Khung thiếu trước lô: cả 6 khung từ 2026-12-19 08:00 đến 2026-12-21 19:00.
+- Bài viết: không có bài nào được viết. Lượt này không chạy 4 cửa vì nguyên nhân gốc của 3 lô trước chưa đổi.
+- Đã kiểm tra lại: proxy của Routine vẫn chặn (403) iec.ch, iso.org, eur-lex.europa.eu, esda.org, vi.wikipedia.org. Không lấy được nguồn ngoài ngành có link nên cửa kiểm chứng nguồn và giám khảo sẽ lặp lại kết quả cũ (8,2–8,6 so với ngưỡng 9). Content/bai vẫn trống; trangHocTheo vẫn rỗng; facts.md chưa có dữ kiện sản phẩm chi tiết.
+- Không hạ chuẩn để lấp khung, không đánh dấu thêm đề [BỎ] (đề 7–12 chưa thử, vẫn còn trong hàng).
+- Cần chủ doanh nghiệp: (a) mở host nguồn chuẩn (iec.ch, iso.org, eur-lex.europa.eu, esda.org, wikipedia) trong network policy của môi trường Routine, (b) điền trangHocTheo và dữ kiện sản phẩm vào facts.md, (c) cân nhắc ngưỡng 9. Có (a) thì lô sau chạy lại đề 7 trở đi.
