@@ -69,3 +69,10 @@ Mẫu:
 - Đã kiểm tra lại: proxy vẫn chặn (403) iec.ch, iso.org, eur-lex.europa.eu, esda.org, vi.wikipedia.org, osha.gov. Không lấy được nguồn ngoài ngành có link. content/bai vẫn trống, facts.md chưa đổi.
 - Không hạ chuẩn để lấp khung, không đánh dấu thêm đề [BỎ].
 - Cần chủ doanh nghiệp: mở host nguồn chuẩn trong network policy của môi trường Routine, điền trangHocTheo và dữ kiện sản phẩm vào facts.md, cân nhắc ngưỡng 9.
+
+## Lô 2026-12-26
+- Khung thiếu trước lô: cả 6 khung từ 2026-12-26 08:00 đến 2026-12-28 19:00.
+- Bài viết: không có bài nào được viết. Không chạy 4 cửa.
+- Đã kiểm tra lại: proxy vẫn chặn (403) iec.ch, iso.org, eur-lex.europa.eu, esda.org, vi.wikipedia.org, osha.gov, unsplash.com. Không lấy được nguồn ngoài ngành có link nên các lô trước đều dừng ở 7,4–8,8 so với ngưỡng 9. content/bai vẫn trống, facts.md chưa đổi.
+- Không hạ chuẩn để lấp khung, không đánh dấu thêm đề [BỎ] (đề 7–12 chưa thử).
+- Cần chủ doanh nghiệp: mở host nguồn chuẩn trong network policy của môi trường Routine, điền trangHocTheo và dữ kiện sản phẩm vào facts.md, cân nhắc ngưỡng 9.
